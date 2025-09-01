@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="logo3.png">  
+    <title>Cart - Sri Sundari Design Studio</title>
+</head>
+
+<body>
+    <section class="header">
+        <a href="index.html"><img src="logo3.png" class="logo" width="100px"></a>
+        <div>
+            <ul class="navbar" id="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="active" href="cart.html"><i class="shopping far fa-shopping-bag"></i></a></li>
+                <a href="#" id="close"><i class="far fa-times"></i></a>
+            </ul>
+        </div>
+        <div class="mobile">
+            <a href="cart.html" class="active"><i class=" far fa-shopping-bag"></i></a>
+            <i class="bar fas fa-outdent " id="bar"></i>
+        </div>
+    </section>
+
+    <section class="hero-shop about-header">
+        <h2>#cart</h2>
+        <p>Addyour coupon & SAVE upto 70%!</p>
+    </section>
+
+    <section class="cart section-p1">
+        <table>
+            <thead>
+                <tr>
+                    <td>Remove</td>
+                    <td>Image</td>
+                    <td>Product</td>
+                    <td>Price</td>
+                    <td>Quantity</td>
+                    <td>Subtotal</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="#"><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="img/products/f1.jpg" alt=""></td>
+                    <td></td>
+                    <td></td>
+                    <td><input type="number" value="1"></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><a href="#"><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="img/products/f2.jpg" alt=""></td>
+                    <td></td>
+                    <td></td>
+                    <td><input type="number" value="1"></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><a href="#"><i class="far fa-times-circle"></i></a></td>
+                    <td><img src="img/products/f3.jpg" alt=""></td>
+                    <td></td>
+                    <td></td>
+                    <td><input type="number" value="1"></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="cart-add section-p1">
+        <!-- Coupon Section -->
+        <div class="coupon">
+            <h4>Apply Coupon</h4>
+            <div class="input">
+                <input type="text" id="coupon-code" placeholder="Enter Your Coupon">
+                <button id="apply-coupon" class="normal">Apply</button>
+            </div>
+        </div>
+
+        <!-- Cart Totals Section -->
+        <div class="cart-tot">
+            <h4>Cart Totals</h4>
+            <table>
+                <tr>
+                    <td>Cart Subtotal</td>
+                    <td id="subtotal">₹0.00</td>
+                </tr>
+                <tr>
+                    <td>Discount</td>
+                    <td id="discount">- ₹0.00</td>
+                </tr>
+                <tr>
+                    <td>Shipping</td>
+                    <td>Free</td>
+                </tr>
+                <tfoot>
+                    <tr>
+                        <td><strong>Total</strong></td>
+                        <td id="total"><strong>₹0.00</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+            <h4>Shipping Details</h4>
+        <form id="checkout-form">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="tel" id="mobile" placeholder="Mobile Number" required pattern="[0-9]{10}">
+            <textarea id="address" placeholder="Full Address" required></textarea>
+            <button type="submit" class="normal">Proceed to Checkout</button>
+        </form>
+        </div>
+    </section><hr/>
+
+
+    <footer class="section-p1">
+        <a href="index.html"><img src="logo3.png" class="logo" width="100px"></a>
+        <div class="col">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> Vasavi complex 1st line, 2nd floor, 24,25</p>
+            <p><strong>Phone:</strong> +91 9347848982</p>
+            <p><strong>Hours:</strong> 9:00 - 9:00, mon - sat</p>
+        </div>
+        <div class="col">
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>about</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+        <!-- <div class="col install">
+         <h4>Install App</h4>
+         <p>From App Store or Google Play</p>
+         <div class="row">
+             <img src="img/pay/app.jpg" alt="">
+             <img src="img/pay/play.jpg" alt="">
+         </div>
+         <p>Secured Payment Gateways</p>
+         <img src="img/pay//pay.png" alt="">
+     </div> -->
+    </footer>
+
+    <div class="copy">
+        <p>&copy; Vaarush Technologies / 2024</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
